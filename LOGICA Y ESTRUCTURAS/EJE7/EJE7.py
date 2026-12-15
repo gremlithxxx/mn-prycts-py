@@ -9,9 +9,18 @@ def fibo(n):
         pass
     return resultado
 
+def fib_reb(n):
+    if n <= 0:
+        return []
+    return [fib(i) for i in range(n)]
+
+def fib(n):
+    if n<=1:
+        return n
+    return fib(n-1) + fib(n-2)
+
 x = int(input("Ingrese un numero> "))
-if x < 50:
-    x = x-40
-    print(fibo(x))
-else:
-    print(fibo(x))
+
+## 5
+# print(fibo(x))
+print(fib_reb(x))
